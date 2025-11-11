@@ -1,0 +1,9 @@
+mark={
+    "rahul":85,
+    "anu":90,
+    "jaya":78
+}
+mark["vishnu"]=88
+print(mark)
+mark.pop("jaya")
+print(mark)

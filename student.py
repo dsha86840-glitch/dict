@@ -1,0 +1,9 @@
+student={
+    "name":"dilu",
+    "age":21,
+    "course":"python"
+}
+print(student["name"])
+student["grade"]="A"
+student.update({"color":"c"})
+print(student)
